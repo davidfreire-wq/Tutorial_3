@@ -1,0 +1,37 @@
+header {
+ background-color: #0074d9; /* Color de fondo azul */
+ display: flex; /* Usamos flexbox para el diseño */
+ align-items: center; /* Alinear elementos verticalmente al centro */
+ padding: 10px; /* Espaciado interno */
+ }
+
+#logo {
+ height: 50px; /* Altura del logo */
+ margin-right: 20px; /* Margen a la derecha del logo */
+ display: flex; /* Usamos flexbox para el logo */
+ align-items: center; /* Alinear verticalmente el logo */
+ }
+
+header h1 {
+ color: white; /* Color del texto */
+ text-align: center; /* Alinear texto al centro */
+ flex-grow: 1; /* Hacer que el título ocupe el espacio restante */
+ }
+
+body, html { 
+margin: 0; /* Sin márgenes */
+ padding: 0; /* Sin padding */
+ height: 100%; /* Altura al 100% */
+ }
+
+ #map { 
+border-style: solid;
+height: calc(100% - 100px); /* Ajuste para incluir el header */
+width: 100%; /* Ancho del mapa al 100% */
+}
+
+.popup-img-zonas{
+		width: 100% ;
+		height: auto;
+}
+
